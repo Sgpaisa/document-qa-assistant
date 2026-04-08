@@ -1,0 +1,10 @@
+llama-index
+llama-index-llms-google-genai
+llama-index-vector-stores-pinecone
+pinecone-client
+fastapi
+uvicorn[standard]
+python-multipart
+google-cloud-aiplatform
+vertexai
+python-dotenv
